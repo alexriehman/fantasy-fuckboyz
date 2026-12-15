@@ -1,0 +1,3 @@
+# Release candidate
+
+Keep root index.html unchanged until approval. Refresh shared regular-season data separately from preview/postseason.js. Postseason rows: year, week, home, away, hp, ap, winner (HOME/AWAY/TIE/UNDECIDED). Only ESPN WINNERS_BRACKET paired matchups. Replace rows by year/week/pair, never append duplicates. Do not count pending scores or consolation in career playoff stats. Confirm championship and punishment independently. 2021 weekly data unavailable; no uncensored audits. Verify all pages and mobile layouts before promotion. Rollback: preserve pre-promotion root commit and revert only promotion changes.
